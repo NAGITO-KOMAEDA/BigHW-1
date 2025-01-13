@@ -1,0 +1,5 @@
+000 Kazak Angelina Viktorovna 4.75 GameDesigner
+001 Kosareva Uliana Sergeevna 3.6 PrManager
+002 Palatkina Anastasia Viktorovna 4.75 PrManager
+004 Didenko Daria Denisovna 4.66667 GameDEV
+005 Isaeva Maria Sergeevna 4 Lawyer
